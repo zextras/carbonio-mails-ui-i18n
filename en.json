@@ -376,7 +376,6 @@
         "search_failed": "Unable to complete the search for:",
         "tags_list": "Tags: {{tags}}",
         "shared_folder_tags_list": "Shared folder tags: {{tags}}",
-        "tag_removed_name": "{{name}} removed",
         "more_tags_one": "{{count}} more tag",
         "more_tags_other": "{{count}} more tags",
         "remove_tag": "Remove tag",
