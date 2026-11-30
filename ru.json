@@ -580,7 +580,8 @@
         "junk": "Спам",
         "inbox": "Входящие",
         "drafts": "Черновик",
-        "spam": "Спам"
+        "spam": "Спам",
+        "archive": "Архив"
     },
     "settings": {
         "read_rcpt_optn": {
