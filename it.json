@@ -499,7 +499,6 @@
         "search_failed": "Impossibile completare la ricerca per:",
         "tags_list": "Etichette: {{tags}}",
         "shared_folder_tags_list": "Etichette delle cartelle condivise: {{tags}}",
-        "tag_added_name": "{{name}} aggiunta",
         "tag_removed_name": "{{name}} rimossa",
         "remove_tag": "Rimuovi etichetta",
         "manage_tags": "Gestisci etichette",
