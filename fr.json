@@ -447,7 +447,6 @@
         "search_failed": "Impossible de terminer la recherche pour :",
         "tags_list": "Étiquettes : {{tags}}",
         "shared_folder_tags_list": "Étiquettes du dossier partagé : {{tags}}",
-        "tag_added_name": "{{name}} ajouté",
         "tag_removed_name": "{{name}} retiré",
         "more_tags_one": "{{count}} autre étiquette",
         "more_tags_many": "{{count}} autres étiquettes",
