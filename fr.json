@@ -433,7 +433,41 @@
         "import_archive": "Importer l'archive",
         "dismiss": "Annuler",
         "unsupported_file_type": "Format de fichier non supporté. Veuillez sélectionner une archive au format .zip, .tgz, ou .mbox",
-        "import_to_calendar": "Importer dans les Calendriers"
+        "import_to_calendar": "Importer dans les Calendriers",
+        "choose": "Choisir",
+        "choose_representative_name": "Choisissez un nom représentatif",
+        "choose_address_book_color_caption": "Choisissez une couleur pour reconnaître plus facilement ce carnet d'adresses",
+        "custom_color": "Couleur personnalisée ({{hex}})",
+        "customize_color": "Couleur personnalisée",
+        "hex_color": "Code couleur",
+        "choose_color_caption": "Choisissez une couleur pour reconnaître plus facilement ce calendrier",
+        "choose_folder_color_caption": "Choisissez une couleur pour reconnaître plus facilement ce dossier",
+        "error_try_again_search": "Quelque chose s'est mal passé avec votre recherche, veuillez réessayer",
+        "search_invalid_query": "Impossible de lancer la recherche, modifiez ces mots-clés :",
+        "search_failed": "Impossible de terminer la recherche pour :",
+        "tags_list": "Étiquettes : {{tags}}",
+        "shared_folder_tags_list": "Étiquettes du dossier partagé : {{tags}}",
+        "tag_added_name": "{{name}} ajouté",
+        "tag_removed_name": "{{name}} retiré",
+        "more_tags_one": "{{count}} autre étiquette",
+        "more_tags_many": "{{count}} autres étiquettes",
+        "more_tags_other": "{{count}} autres étiquettes",
+        "remove_tag": "Retirer l'étiquette",
+        "manage_tags": "Gérer les étiquettes",
+        "remove_tag_name": "Retirer l'étiquette {{name}}",
+        "show_more_tags_one": "Afficher {{count}} autre étiquette",
+        "show_more_tags_many": "Afficher {{count}} autres étiquettes",
+        "show_more_tags_other": "Afficher {{count}} autres étiquettes",
+        "remove_tag_from_conversation": "Retirer l'étiquette {{name}} de la conversation",
+        "tag_from_owner_folder": "{{name}} (du dossier de {{owner}})",
+        "tag_from_shared_folder": "{{name}} (d'un dossier partagé)",
+        "conversation_messages_one": "{{count}} message",
+        "conversation_messages_many": "{{count}} messages",
+        "conversation_messages_other": "{{count}} messages",
+        "conversation_messages_unread_one": "{{messages}}, {{count}} non lu",
+        "conversation_messages_unread_many": "{{messages}}, {{count}} non lus",
+        "conversation_messages_unread_other": "{{messages}}, {{count}} non lus",
+        "conversation_messages_unread_unknown": "{{messages}}, non lus"
     },
     "message": {
         "snackbar": {
@@ -585,7 +619,8 @@
             "import_archive_started": "L'import de {{filename}} a commencé. Vous serez averti lorsqu'il sera prêt",
             "import_archive_success": "{{filename}} importé avec succès",
             "import_archive_error": "Échec de l'import de {{filename}}. Veuillez réessayer ou contacter votre administrateur",
-            "sending_in_progress": "Envoi du message, veuillez patienter…"
+            "sending_in_progress": "Envoi du message, veuillez patienter…",
+            "search_invalid_query": "Impossible de lancer la recherche, modifiez les mots-clés et réessayez"
         },
         "check_and_try_again": "Merci de vérifier Carbonio et de réessayer",
         "could_not_find_to_show": "Désolé, il n'est pas possible de trouver un élément à afficher",
@@ -858,10 +893,10 @@
     "share": {
         "options": {
             "share_calendar_role": {
-                "admin": "Admin",
-                "manager": "Gestionnaire",
+                "admin": "Gestionnaire (peut voir, modifier, ajouter, supprimer et partager)",
+                "manager": "Éditeur (peut voir, modifier, ajouter et supprimer)",
                 "none": "Aucun",
-                "viewer": "Visualisateur"
+                "viewer": "Lecteur (peut voir)"
             },
             "share_calendar_with": {
                 "external_guests": "Invité(e)s externes (vue seulement)",
@@ -890,7 +925,8 @@
         },
         "conversation_moved_to_trash": "Conversation déplacée dans la corbeille",
         "message_moved_to_archive": "Email déplacé dans Archive",
-        "conversation_moved_to_archive": "Conversation déplacée dans Archive"
+        "conversation_moved_to_archive": "Conversation déplacée dans Archive",
+        "hex_color_copied": "Code couleur copié"
     },
     "title": {
         "new_messages": "Nouveaux messages",
@@ -931,7 +967,8 @@
         "view_more_one": "Voir {{count}} élément supplémentaire",
         "view_more_many": "Voir {{count}} éléments supplémentaires",
         "view_more_other": "Voir {{count}} éléments supplémentaires",
-        "export_archive_disabled": "Ce dossier est vide et ne peut pas être exporté"
+        "export_archive_disabled": "Ce dossier est vide et ne peut pas être exporté",
+        "copy_hex_color": "Copier le code couleur"
     },
     "displayer": {
         "archive_title1": "Sauvegarder un email dans les archives afin de pouvoir le consulter plus tard.",
@@ -1020,8 +1057,8 @@
                 "body": {
                     "message2": "Souhaitez-vous supprimer définitivement le dossier sélectionné ?",
                     "message4": "Si vous le supprimez, tout le contenu relatif sera supprimé définitivement et il ne sera pas possible de restaurer le dossier.",
-                    "message1": "Souhaitez-vous vider le dossier sélectionné ?",
-                    "message3": "Si vous le supprimez, tout le contenu relatif sera déplacé dans la corbeille et le dossier ne sera plus visible."
+                    "message1": "Souhaitez-vous supprimer le dossier sélectionné ?",
+                    "message3": "Si vous le supprimez, il sera déplacé, avec tout son contenu associé, dans la corbeille."
                 }
             },
             "empty": {
