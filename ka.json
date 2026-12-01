@@ -352,7 +352,26 @@
         "choose_folder_color_caption": "აირჩიეთ ფერი, რომ ეს საქაღალდე უფრო ადვილად საცნობი იყოს",
         "error_try_again_search": "ძებნასთან დაკავშირებით რაღაც არასწორად წავიდა. სცადეთ კიდევ",
         "search_invalid_query": "ძებნის გაშვება შეუძლებელია. ჩაასწორეთ ეს საძიებო სიტყვები:",
-        "search_failed": "ძებნის დასრულება შეუძლებელია სტრიქონისთვის:"
+        "search_failed": "ძებნის დასრულება შეუძლებელია სტრიქონისთვის:",
+        "tags_list": "ჭდეები: {{tags}}",
+        "shared_folder_tags_list": "გაზიარებული საქაღალდის ჭდეები: {{tags}}",
+        "more_tags_one": "კიდევ {{count}} ჭდე",
+        "more_tags_other": "კიდევ {{count}} ჭდე",
+        "remove_tag": "ჭდის წაშლა",
+        "manage_tags": "ჭდეების მართვა",
+        "remove_tag_name": "წაიშალოს ჭდე {{name}}",
+        "show_more_tags_one": "კიდევ {{count}} ჭდის ჩვენება",
+        "show_more_tags_other": "კიდევ {{count}} ჭდის ჩვენება",
+        "remove_tag_from_conversation": "ჭდის {{name}} წაშლა საუბრიდან",
+        "tag_from_owner_folder": "{{name}} ({{owner}}-ის საქაღალდიდან)",
+        "tag_from_shared_folder": "{{name}} (გაზიარებული საქაღალდიდან)",
+        "conversation_messages_one": "{{count}} შეტყობინება",
+        "conversation_messages_other": "{{count}} შეტყობინება",
+        "conversation_messages_unread_one": "{{messages}}, {{count}} წაუკითხავია",
+        "conversation_messages_unread_other": "{{messages}}, {{count}} წაუკითხავია",
+        "conversation_messages_unread_unknown": "{{messages}}, წაუკითხავი",
+        "tag_added_name": "{{name}} დაემატა",
+        "tag_removed_name": "{{name}} წაიშალა"
     },
     "folder_panel": {
         "modal": {
