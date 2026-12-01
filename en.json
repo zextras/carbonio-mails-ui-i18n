@@ -390,7 +390,9 @@
         "conversation_messages_other": "{{count}} messages",
         "conversation_messages_unread_one": "{{messages}}, {{count}} unread",
         "conversation_messages_unread_other": "{{messages}}, {{count}} unread",
-        "conversation_messages_unread_unknown": "{{messages}}, unread"
+        "conversation_messages_unread_unknown": "{{messages}}, unread",
+        "tag_added_name": "{{name}} added",
+        "tag_removed_name": "{{name}} removed"
     },
     "messages": {
         "encrypted_message": "This message has been encrypted. To view it click on \"Decrypt Message\"",
