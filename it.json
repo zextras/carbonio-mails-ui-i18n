@@ -517,7 +517,9 @@
         "conversation_messages_other": "{{count}} messaggi",
         "conversation_messages_unread_one": "{{messages}}, {{count}} non letto",
         "conversation_messages_unread_many": "{{messages}}, {{count}} non letti",
-        "conversation_messages_unread_other": "{{messages}}, {{count}} non letti"
+        "conversation_messages_unread_other": "{{messages}}, {{count}} non letti",
+        "tag_added_name": "{{name}} aggiunta",
+        "tag_removed_name": "{{name}} rimossa"
     },
     "tooltip": {
         "add_attachments": "Aggiungi allegati",
