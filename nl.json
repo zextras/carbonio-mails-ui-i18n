@@ -626,10 +626,10 @@
         "modal": {
             "delete": {
                 "body": {
-                    "message1": "Wilt u de geselecteerde map leegmaken?",
+                    "message1": "Wilt u de geselecteerde map verwijderen?",
                     "message2": "Wilt u de geselecteerde map definitief verwijderen?",
                     "message4": "Als u deze verwijdert, wordt alle gerelateerde inhoud definitief verwijderd en is de map niet langer zichtbaar.",
-                    "message3": "Als u deze verwijdert, wordt alle gerelateerde inhoud naar de Prullenmand verplaatst en is de map niet langer zichtbaar."
+                    "message3": "De map en de volledige inhoud ervan worden naar de Prullenmand verplaatst."
                 }
             },
             "empty": {
