@@ -818,8 +818,8 @@
                 "body": {
                     "message2": "¿Quieres eliminar la carpeta seleccionada?",
                     "message4": "Si la eliminas, todo su contenido será eliminado permanentemente y ya no se podrá recuperar.",
-                    "message3": "Si la eliminas, todo su contenido se moverá a la Papelera y la carpeta ya no será visible.",
-                    "message1": "¿Quieres eliminar todo el contenido de la carpeta seleccionada?"
+                    "message3": "La carpeta y todo su contenido se moverán a la Papelera.",
+                    "message1": "¿Quieres eliminar la carpeta seleccionada?"
                 }
             },
             "empty": {
