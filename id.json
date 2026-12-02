@@ -795,9 +795,9 @@
             "delete": {
                 "body": {
                     "message2": "Apakah Anda ingin menghapus folder yang dipilih secara permanen?",
-                    "message3": "Jika dihapus, semua konten terkait akan dipindahkan ke Tempat Sampah dan folder tidak terlihat lagi.",
+                    "message3": "Folder beserta seluruh isinya akan dipindahkan ke Trash.",
                     "message4": "Jika dihapus, semua konten terkait akan dihapus secara permanen dan folder tidak dapat dipulihkan lagi.",
-                    "message1": "Apakah Anda ingin mengosongkan folder yang dipilih?"
+                    "message1": "Apakah Anda ingin menghapus folder yang dipilih?"
                 }
             },
             "empty": {
