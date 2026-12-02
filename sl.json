@@ -1005,8 +1005,8 @@
         "modal": {
             "delete": {
                 "body": {
-                    "message1": "Ali želite izprazniti izbrano mapo?",
-                    "message3": "Če jo izbrišete, bodo vse povezane vsebine premaknjene v Smeti in mapa ne bo več vidna.",
+                    "message1": "Ali želite izbrisati izbrano mapo?",
+                    "message3": "Mapa bo skupaj z vso vsebino premaknjena v Smeti.",
                     "message4": "Če jo izbrišete, bodo vse povezane vsebine trajno odstranjene in mape ne bo več mogoče obnoviti.",
                     "message2": "Ali želite trajno izbrisati izbrano mapo?"
                 }
