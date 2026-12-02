@@ -925,9 +925,9 @@
         "modal": {
             "delete": {
                 "body": {
-                    "message3": "Ao excluí-la, todo o seu conteúdo será movido para a lixeira e a pasta não ficará mais visível.",
+                    "message3": "A pasta e todo o seu conteúdo serão movidos para o Lixo.",
                     "message4": "Ao excluí-la, todo o seu conteúdo será excluído permanentemente e não poderá mais ser recuperado.",
-                    "message1": "Deseja excluir todo o conteúdo da pasta selecionada?",
+                    "message1": "Pretende eliminar a pasta selecionada?",
                     "message2": "Deseja excluir permanentemente a pasta selecionada?"
                 }
             },
