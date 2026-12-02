@@ -729,9 +729,9 @@
             },
             "delete": {
                 "body": {
-                    "message1": "Möchten Sie den ausgewählten Ordner leeren?",
+                    "message1": "Möchten Sie den ausgewählten Ordner löschen?",
                     "message2": "Möchten Sie den ausgewählten Ordner endgültig löschen?",
-                    "message3": "Wenn Sie es löschen, wird der gesamte Inhalt in den Papierkorb verschoben und der Ordner wird nicht länger sichtbar sein.",
+                    "message3": "Der Ordner wird mit seinem gesamten Inhalt in den Papierkorb verschoben.",
                     "message4": "Wenn Sie es löschen, wird der gesamte Inhalt unwiderruflich entfernt und der Ordner kann nicht wiederhergestellt werden."
                 }
             },
