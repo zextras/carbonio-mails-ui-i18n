@@ -166,8 +166,8 @@
                 "body": {
                     "message2": "Véglegesen törli a kijelölt mappát?",
                     "message4": "Ha törli, az összes kapcsolódó tartalom véglegesen eltávolításra kerül, és a mappa már nem lesz helyreállítható.",
-                    "message3": "Ha törli, az összes kapcsolódó tartalom a Kukába kerül, és a mappa a továbbiakban nem lesz látható.",
-                    "message1": "Kiüríti a kijelölt mappát?"
+                    "message3": "A mappa a teljes tartalmával együtt a Kukába kerül.",
+                    "message1": "Törli a kijelölt mappát?"
                 }
             },
             "empty": {
