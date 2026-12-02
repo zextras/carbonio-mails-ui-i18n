@@ -1056,7 +1056,7 @@
                     "message2": "Souhaitez-vous supprimer définitivement le dossier sélectionné ?",
                     "message4": "Si vous le supprimez, tout le contenu relatif sera supprimé définitivement et il ne sera pas possible de restaurer le dossier.",
                     "message1": "Souhaitez-vous supprimer le dossier sélectionné ?",
-                    "message3": "Si vous le supprimez, il sera déplacé, avec tout son contenu associé, dans la corbeille."
+                    "message3": "Le dossier et tout son contenu seront déplacés vers la corbeille."
                 }
             },
             "empty": {
