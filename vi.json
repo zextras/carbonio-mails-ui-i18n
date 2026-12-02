@@ -643,8 +643,8 @@
             "delete": {
                 "body": {
                     "message2": "Bạn muốn xoá vĩnh viễn thư mục đã chọn?",
-                    "message3": "Nếu bạn xóa nó, tất cả nội dung liên quan sẽ được chuyển vào Thùng rác và thư mục sẽ không còn hiển thị nữa.",
-                    "message1": "Bạn muốn dọn sạch thư mục đã chọn?",
+                    "message3": "Thư mục cùng toàn bộ nội dung bên trong sẽ được chuyển vào Thùng rác.",
+                    "message1": "Bạn có muốn xóa thư mục đã chọn không?",
                     "message4": "Nếu bạn xóa nó, tất cả nội dung liên quan sẽ bị xóa vĩnh viễn và thư mục sẽ không thể khôi phục được nữa."
                 }
             },
