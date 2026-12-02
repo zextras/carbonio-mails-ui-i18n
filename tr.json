@@ -749,9 +749,9 @@
             },
             "delete": {
                 "body": {
-                    "message1": "Seçili klasörü boşaltmak istiyor musunuz?",
+                    "message1": "Seçili klasörü silmek istiyor musunuz?",
                     "message2": "Seçili klasörü kalıcı olarak silmek istiyor musunuz?",
-                    "message3": "Silerseniz, ilgili içerik çöp kutusuna taşınacak ve klasör artık görüntülenmeyecek.",
+                    "message3": "Klasör tüm içeriğiyle birlikte çöp kutusuna taşınacak.",
                     "message4": "Silerseniz, ilgili tüm içerik kalıcı olarak silinecek ve klasör artık kullanılamayacak."
                 }
             },
