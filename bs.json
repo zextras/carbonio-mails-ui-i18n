@@ -184,10 +184,10 @@
         "modal": {
             "delete": {
                 "body": {
-                    "message1": "Želite li isprazniti odabrani direktorij?",
+                    "message1": "Želite li izbrisati odabrani direktorij?",
                     "message2": "Želite li trajno izbrisati izabrani direktorij?",
                     "message4": "Ako ga izbrišete, njegov sadržaj će biti trajno uklonjen i direktorij se više neće moći vratiti.",
-                    "message3": "Ako ga izbrišete, njegov sadržaj će biti premješten u Otpad i direktorij više neće biti vidljiv."
+                    "message3": "Direktorij će zajedno sa svim svojim sadržajem biti premješten u Otpad."
                 }
             },
             "empty": {
