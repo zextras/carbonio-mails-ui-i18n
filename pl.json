@@ -513,7 +513,33 @@
         "custom_color": "Niestandardowy kolor ({{hex}})",
         "customize_color": "Dostosuj kolor",
         "hex_color": "Kolor Hex",
-        "choose": "Wybierz"
+        "choose": "Wybierz",
+        "error_try_again_search": "Coś poszło nie tak z Twoim wyszukiwaniem, spróbuj ponownie",
+        "search_invalid_query": "Nie udało się uruchomić wyszukiwania, edytuj te słowa kluczowe:",
+        "search_failed": "Nie udało się ukończyć wyszukiwania dla:",
+        "tags_list": "Etykiety: {{tags}}",
+        "shared_folder_tags_list": "Etykiety udostępnionego folderu: {{tags}}",
+        "more_tags_one": "i {{count}} inna etykieta",
+        "more_tags_few": "i {{count}} inne etykiety",
+        "more_tags_many": "i {{count}} innych etykiet",
+        "remove_tag": "Usuń etykietę",
+        "manage_tags": "Zarządzaj etykietami",
+        "remove_tag_name": "Usuń etykietę {{name}}",
+        "show_more_tags_one": "Pokaż {{count}} inną etykietę",
+        "show_more_tags_few": "Pokaż {{count}} inne etykiety",
+        "show_more_tags_many": "Pokaż {{count}} innych etykiet",
+        "remove_tag_from_conversation": "Usuń etykietę {{name}} z konwersacji",
+        "tag_from_owner_folder": "{{name}} (z folderu od {{owner}})",
+        "tag_from_shared_folder": "{{name}} (z udostępnionego folderu)",
+        "conversation_messages_one": "{{count}} wiadomość",
+        "conversation_messages_few": "{{count}} wiadomości",
+        "conversation_messages_many": "{{count}} wiadomości",
+        "conversation_messages_unread_one": "{{messages}}, {{count}} nieprzeczytana",
+        "conversation_messages_unread_few": "{{messages}}, {{count}} nieprzeczytane",
+        "conversation_messages_unread_many": "{{messages}}, {{count}} nieprzeczytanych",
+        "conversation_messages_unread_unknown": "{{messages}}, nieprzeczytane",
+        "tag_added_name": "{{name}} zostało dodane",
+        "tag_removed_name": "{{name}} zostało usunięte"
     },
     "message": {
         "snackbar": {
@@ -718,7 +744,8 @@
             "import_archive_started": "Importowanie {{filename}} zostało rozpoczęte. Będziesz powiadomiony, kiedy zostanie ukończone",
             "import_archive_success": "{{filename}} zostało zaimportowane",
             "import_archive_error": "Importowanie {{filename}} się nie powiodło. Spróbuj ponownie lub skontaktuj się z Twoim administratorem",
-            "sending_in_progress": "Wysyłanie wiadomości, prosimy o cierpliwość…"
+            "sending_in_progress": "Wysyłanie wiadomości, prosimy o cierpliwość…",
+            "search_invalid_query": "Nie udało się uruchomić wyszukiwania, edytuj słowa kluczowe i spróbuj ponownie"
         },
         "modal": {
             "delete": {
