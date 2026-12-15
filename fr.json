@@ -465,7 +465,9 @@
         "conversation_messages_unread_one": "{{messages}}, {{count}} non lu",
         "conversation_messages_unread_many": "{{messages}}, {{count}} non lus",
         "conversation_messages_unread_other": "{{messages}}, {{count}} non lus",
-        "conversation_messages_unread_unknown": "{{messages}}, non lus"
+        "conversation_messages_unread_unknown": "{{messages}}, non lus",
+        "tag_added_name": "{{name}} ajouté",
+        "tag_removed_name": "{{name}} retiré"
     },
     "message": {
         "snackbar": {
