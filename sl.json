@@ -8,7 +8,8 @@
             "drag_and_drop": {
                 "content": "Spustite priponke tukaj za hitro dodajanje v to e-pošto",
                 "title": "Način povleci in spusti"
-            }
+            },
+            "add_original": "Dodaj izvirne priloge"
         },
         "uploadCertificate": {
             "removeCertificateToEncrypt": "Odstrani potrdilo za šifriranje (S/MIME)",
@@ -360,7 +361,58 @@
         "reset": "Ponastavi",
         "sort_by": "Urejeno po",
         "show": "Prikaži",
-        "senderslist_numentries": "{{count}} od {{max}}"
+        "senderslist_numentries": "{{count}} od {{max}}",
+        "uploading": "Nalaganje",
+        "reset_sort_and_filter_to_default": "Ponastavi na privzeto",
+        "always_request_read_receipts": "Vedno zahtevaj potrdilo o branju",
+        "read_receipt_description": "Prejemajte obvestila, ko prejemniki odprejo vaša e-poštna sporočila. Ta nastavitev velja za vsa sporočila, razen če jo ročno spremenite.",
+        "composing_messages_read_receipt": "Potrdilo o branju",
+        "view_all_actions": "Prikaži vsa dejanja",
+        "import": "Uvozi",
+        "export": "Izvozi",
+        "export_archive": "Izvozi arhiv",
+        "import_archive": "Uvozi arhiv",
+        "dismiss": "Opusti",
+        "unsupported_file_type": "Nepodprta oblika datoteke. Izberite arhiv v obliki .zip, .tgz ali .mbox.",
+        "import_to_calendar": "Uvozi v koledarje",
+        "choose_color_caption": "Izberite barvo za lažje prepoznavanje tega koledarja",
+        "choose_address_book_color_caption": "Izberite barvo za lažje prepoznavanje tega imenika",
+        "choose_folder_color_caption": "Izberite barvo za lažje prepoznavanje te mape",
+        "choose_representative_name": "Izberite opisno ime",
+        "custom_color": "Barva po meri ({{hex}})",
+        "customize_color": "Prilagodi barvo",
+        "hex_color": "Hex koda barve",
+        "choose": "Izberite",
+        "error_try_again_search": "Pri iskanju je prišlo do napake. Poskusite znova",
+        "search_invalid_query": "Iskanja ni mogoče izvesti. Spremenite naslednje ključne besede:",
+        "search_failed": "Iskanja ni mogoče dokončati za:",
+        "tags_list": "Oznake: {{tags}}",
+        "shared_folder_tags_list": "Oznake mape v skupni rabi: {{tags}}",
+        "more_tags_one": "Še {{count}} oznaka",
+        "more_tags_two": "Še {{count}} oznaki",
+        "more_tags_few": "Še {{count}} oznake",
+        "more_tags_other": "Še {{count}} oznak",
+        "remove_tag": "Odstrani oznako",
+        "manage_tags": "Upravljaj oznake",
+        "remove_tag_name": "Odstrani oznako {{name}}",
+        "show_more_tags_one": "Prikaži še {{count}} oznako",
+        "show_more_tags_two": "Prikaži še {{count}} oznaki",
+        "show_more_tags_few": "Prikaži še {{count}} oznake",
+        "show_more_tags_other": "Prikaži še {{count}} oznak",
+        "remove_tag_from_conversation": "Odstrani oznako {{name}} iz pogovora",
+        "tag_from_owner_folder": "{{name}} (iz mape uporabnika {{owner}})",
+        "tag_from_shared_folder": "{{name}} (iz mape v skupni rabi)",
+        "conversation_messages_one": "{{count}} sporočilo",
+        "conversation_messages_two": "{{count}} sporočili",
+        "conversation_messages_few": "{{count}} sporočila",
+        "conversation_messages_other": "{{count}} sporočil",
+        "conversation_messages_unread_one": "{{messages}}, {{count}} neprebrano",
+        "conversation_messages_unread_two": "{{messages}}, {{count}} neprebrani",
+        "conversation_messages_unread_few": "{{messages}}, {{count}} neprebrana",
+        "conversation_messages_unread_other": "{{messages}}, {{count}} neprebranih",
+        "conversation_messages_unread_unknown": "{{messages}}, neprebrano",
+        "tag_added_name": "{{name}} – dodano",
+        "tag_removed_name": "{{name}} – odstranjeno"
     },
     "action": {
         "search": "Iskanje",
@@ -438,7 +490,15 @@
             "tag_not_updated": "Nekaj je šlo narobe, oznaka ni bila posodobljena. Poskusite znova.",
             "apply_filter_error": "Filter se še vedno izvaja na strežniku, vendar traja predolgo za prikaz vključenih elementov. Filter bo še naprej deloval brez dodatnih informacij.",
             "folder_will_be_moved_in_time": "Ta mapa bo premaknjena čez {{remainingTime}}.",
-            "folder_empty": "Smeti uspešno izpraznjene"
+            "folder_empty": "Smeti uspešno izpraznjene",
+            "folder_emptied": "Mapa je bila uspešno izpraznjena",
+            "conversation_marked_as_non_spam": "Pogovor ni označen kot neželena pošta",
+            "conversation_marked_as_spam": "Pogovor je označen kot neželena pošta",
+            "import_archive_started": "Uvoz datoteke {{filename}} se je začel. Ko bo uvoz končan, boste prejeli obvestilo",
+            "import_archive_success": "Datoteka {{filename}} je bila uspešno uvožena",
+            "import_archive_error": "Uvoz datoteke {{filename}} ni uspel. Poskusite znova ali se obrnite na skrbnika sistema",
+            "sending_in_progress": "Pošiljanje sporočila, počakajte …",
+            "search_invalid_query": "Iskanja ni mogoče izvesti. Spremenite ključne besede in poskusite znova"
         },
         "permanent_delete_title": "Ali ste prepričani, da želite trajno izbrisati ta element?",
         "encrypted_message": "To sporočilo je šifrirano. Za ogled kliknite \"Dešifriraj sporočilo\"",
@@ -530,7 +590,11 @@
         "extra_windows": {
             "opening_blocked": "Za dokončanje dejanja mora Carbonio odpreti novo okno.\nPreverite nastavitve brskalnika",
             "popup_blocked": "Za dokončanje dejanja mora Carbonio odpreti novo okno.\nPreverite nastavitve brskalnika"
-        }
+        },
+        "confirm_delete_draft_one": "Ali ste prepričani, da želite izbrisati ta osnutek?",
+        "confirm_delete_draft_two": "Ali ste prepričani, da želite izbrisati ta osnuteka?",
+        "confirm_delete_draft_few": "Ali ste prepričani, da želite izbrisati te osnutke?",
+        "confirm_delete_draft_other": "Ali ste prepričani, da želite izbrisati te osnutke?"
     },
     "message": {
         "copy": "Kopiraj",
@@ -576,13 +640,13 @@
             "share_calendar_with": {
                 "internal_users_groups": "Notranji uporabniki ali skupine",
                 "external_guests": "Zunanji gostje (samo ogled)",
-                "public": "Javno (samo ogled, geslo ni potrebno)"
+                "public": "Deli javno (samo ogled, geslo ni potrebno)"
             },
             "share_calendar_role": {
                 "none": "Brez",
-                "admin": "Administrator",
-                "manager": "Upravitelj",
-                "viewer": "Ogledovalec"
+                "admin": "Skrbnik (lahko pregleduje, ureja, dodaja, briše in deli)",
+                "manager": "Upravitelj (lahko pregleduje, ureja, dodaja in briše)",
+                "viewer": "Bralec (lahko pregleduje)"
             }
         },
         "recipients_address": "E-poštni naslovi prejemnikov",
@@ -606,7 +670,11 @@
         },
         "email_moved_to_trash": "E-pošta je bila premaknjena v Smeti",
         "folder_shared": "Mapa je bila deljena",
-        "share_updated": "\"Pravice za dostop posodobljene\""
+        "share_updated": "\"Pravice za dostop posodobljene\"",
+        "conversation_moved_to_trash": "Pogovor je bil premaknjen v koš",
+        "message_moved_to_archive": "E-poštno sporočilo je bilo premaknjeno v arhiv",
+        "conversation_moved_to_archive": "Pogovor je bil premaknjen v arhiv",
+        "hex_color_copied": "Hex koda barve je bila kopirana"
     },
     "tooltip": {
         "revoke": "Prekliči dostop",
@@ -634,7 +702,21 @@
             "noPreviousEmails": "Ni prejšnjih e-poštnih sporočil"
         },
         "markedAsSingedSmime": "Označeno kot podpisano (S/MIME)",
-        "moreActions": "Več dejanj"
+        "moreActions": "Več dejanj",
+        "view_more_one": "Prikaži še {{count}} element",
+        "view_more_two": "Prikaži še {{count}} elementa",
+        "view_more_few": "Prikaži še {{count}} elemente",
+        "view_more_other": "Prikaži še {{count}} elementov",
+        "account_unread_count_one": "{{count}} neprebrano sporočilo",
+        "account_unread_count_two": "{{count}} neprebrani sporočili",
+        "account_unread_count_few": "{{count}} neprebrana sporočila",
+        "account_unread_count_other": "{{count}} neprebranih sporočil",
+        "subfolder_unread_count_one": "{{count}} neprebrano sporočilo v podmapah",
+        "subfolder_unread_count_two": "{{count}} neprebrani sporočili v podmapah",
+        "subfolder_unread_count_few": "{{count}} neprebrana sporočila v podmapah",
+        "subfolder_unread_count_other": "{{count}} neprebranih sporočil v podmapah",
+        "export_archive_disabled": "Ta mapa je prazna in je ni mogoče izvoziti",
+        "copy_hex_color": "Kopiraj hex kodo barve"
     },
     "modal": {
         "initializeError": {
@@ -651,7 +733,30 @@
             "certificatePassword": "Geslo certifikata",
             "upload": "Naloži"
         },
-        "messageFilteringList": "Prikazanih je samo prvih 100 rezultatov. Zožite iskanje, da si ogledate celoten seznam."
+        "messageFilteringList": "Prikazanih je samo prvih 100 rezultatov. Zožite iskanje, da si ogledate celoten seznam.",
+        "export_archive": {
+            "description": "Izberite obliko datoteke za izvoz.",
+            "file_type": {
+                "zip": "ZIP · Stisnjen arhiv poštnega predala",
+                "tgz": "TGZ · Arhiv Carbonio"
+            }
+        },
+        "import_archive": {
+            "file_type": {
+                "mbox": "MBOX · Arhiv poštnega predala",
+                "zip": "ZIP · Stisnjen arhiv poštnega predala",
+                "tgz": "TGZ · Stisnjen arhiv poštnega predala"
+            },
+            "size_label": "Velikost",
+            "destination_label": "Cilj",
+            "warning": "Tega dejanja ni mogoče razveljaviti. Če velikost presega vašo kvoto, bo uvoz izveden le delno."
+        },
+        "import": {
+            "title": "Ste pripravljeni na uvoz?"
+        },
+        "export": {
+            "title": "Ste pripravljeni na izvoz?"
+        }
     },
     "displayer": {
         "search_description1": "Ali izberite \"Napredni filtri\" za natančnejše iskanje.",
@@ -697,7 +802,8 @@
         "inbox": "Prejeto",
         "junk": "Neželeno",
         "sent": "Poslano",
-        "spam": "Spam"
+        "spam": "Spam",
+        "archive": "Arhiv"
     },
     "settings": {
         "app": "Nastavitve",
@@ -755,7 +861,11 @@
             "passwordIsCorrect": "Geslo je pravilno",
             "passwordIsInCorrect": "Geslo je napačno",
             "EnterPasswordMsg": "Za uporabo S/MIME dejanj vnesite geslo",
-            "unableToDecrypt": "Ni mogoče dešifrirati"
+            "unableToDecrypt": "Ni mogoče dešifrirati",
+            "noPersonalCertificate": "Seznam osebnih certifikatov je prazen",
+            "personalCertificatesTitle": "Osebni certifikati za podpisovanje, kriptiranje in dekriptiranje",
+            "recipientCertificatesTitle": "Prejemniški certifikati za kriptiranje",
+            "noRecipientCertificate": "Seznam certifikatov prejemnikov je prazen"
         },
         "actions": "Dejanja",
         "add_action": "Dodaj novo dejanje",
@@ -993,7 +1103,8 @@
         "action": {
             "edit_properties": "Uredi lastnosti",
             "empty": {
-                "trash": "Izprazni Smeti"
+                "trash": "Izprazni Smeti",
+                "folder_panel": "Izprazni mapo"
             },
             "wipe": {
                 "folder_panel": "Izbriši vsebino mape"
@@ -1014,7 +1125,19 @@
             "empty": {
                 "body": {
                     "message1": "Ali želite izprazniti izbrano mapo?",
-                    "message2": "Če jo izpraznite, bodo vse povezane vsebine trajno izbrisane."
+                    "message2": "Če jo izpraznite, bodo vse povezane vsebine trajno izbrisane.",
+                    "message3": "Tega dejanja ni mogoče razveljaviti."
+                },
+                "folder": {
+                    "button": {
+                        "yes": "Da, izprazni mapo",
+                        "no": "Ne, prekliči"
+                    }
+                },
+                "trash": {
+                    "button": {
+                        "yes": "Da, izprazni"
+                    }
                 }
             },
             "lists-item": {
@@ -1058,7 +1181,8 @@
         "warning": "Opozorilo"
     },
     "labels": {
-        "composing_messages": "Sestavljanje sporočil"
+        "composing_messages": "Sestavljanje sporočil",
+        "compose": "Novo sporočilo"
     },
     "messages,new_email": "nova e-pošta",
     "modals": {
@@ -1066,7 +1190,11 @@
             "button_apply": "Uporabi",
             "label_confirm_request": "Ali želite uporabiti filter?",
             "title": "Uporaba filtra \"{{filterName}}\"",
-            "label_confirm_msg": "Več kot je sporočil, več časa bo potrebnega za uporabo filtra."
+            "label_confirm_msg": "Več kot je sporočil, več časa bo potrebnega za uporabo filtra.",
+            "apply_folder_one": "<bold>{{count}} sporočilo</bold> bo obdelano v izbrani mapi.",
+            "apply_folder_two": "<bold>{{count}} sporočili</bold> bosta obdelani v izbrani mapi.",
+            "apply_folder_few": "<bold>{{count}} sporočila</bold> bodo obdelana v izbrani mapi.",
+            "apply_folder_other": "<bold>{{count}} sporočil</bold> bo obdelano v izbrani mapi."
         }
     },
     "new_folder": "Nova mapa",
@@ -1126,7 +1254,9 @@
         "to": "Za",
         "unread": "Neprebrano",
         "show": "Prikaz:",
-        "sort_by": "Urejeno po:"
+        "sort_by": "Urejeno po:",
+        "all": "Vsa",
+        "default": "Privzeto"
     },
     "title": {
         "new_messages": "Nova sporočila",
@@ -1181,6 +1311,103 @@
         "loading_message": "Nalagam sporočilo, prosim počakajte..."
     },
     "error": {
-        "invalid_recipient": "Naslov prejemnika {{invalidAddress}} ne obstaja ali je neveljaven"
+        "invalid_recipient": "Naslov prejemnika \"{{invalidAddress}}\" ne obstaja ali je neveljaven",
+        "invalid_recipients": "Naslovi prejemnikov \"{{invalidAddresses}}\" ne obstajajo ali so neveljavni"
+    },
+    "smart_link_modal": {
+        "body": {
+            "text1": "Priloga presega največjo dovoljeno velikost za pošiljanje sporočila.",
+            "text2": "Ali jo želite pretvoriti v pametno povezavo?"
+        },
+        "header": {
+            "title": "Naloži prilogo kot pametno povezavo"
+        },
+        "progress": {
+            "title": "Nalaganje priloge kot pametne povezave",
+            "text": "Nalaganje velike priloge lahko traja nekaj časa. Prosimo, počakajte."
+        }
+    },
+    "editView": {
+        "footer": {
+            "draftSaveTime": "Osnutek shranjen ob {{time}}",
+            "draftSaveDateTime": "Osnutek shranjen dne {{date}} ob {{time}}",
+            "draftSaving": "Shranjevanje …",
+            "draftNotSaved": "Osnutek ni shranjen"
+        }
+    },
+    "lexical-label": {
+        "paragraph": "Odstavek",
+        "heading_1": "Naslov 1",
+        "heading_2": "Naslov 2",
+        "heading_3": "Naslov 3",
+        "heading_4": "Naslov 4",
+        "heading_5": "Naslov 5",
+        "heading_6": "Naslov 6",
+        "blockquote": "Bločni citat",
+        "bold": "Krepko",
+        "italic": "Ležeče",
+        "underline": "Podčrtano",
+        "strikethrough": "Prečrtano",
+        "remove_format": "Počisti oblikovanje",
+        "align_left": "Poravnaj levo",
+        "align_center": "Poravnaj na sredino",
+        "align_right": "Poravnaj desno",
+        "align_justify": "Obojestranska poravnava",
+        "indent_increase": "Povečaj zamik",
+        "indent_decrease": "Zmanjšaj zamik",
+        "bullet_list": "Označen seznam",
+        "numbered_list": "Oštevilčen seznam",
+        "link": "Povezava",
+        "table": "Tabela",
+        "image": "Slika",
+        "special_character": "Posebni znak",
+        "emoji": "Čustveni simbol",
+        "show_blocks": "Prikaži bloke",
+        "source_code": "Izvorna koda",
+        "insert_edit_link": "Vstavi/uredi povezavo",
+        "url": "URL",
+        "text_to_display": "Besedilo za prikaz",
+        "link_title": "Naslov",
+        "open_link_in": "Odpri povezavo v …",
+        "current_window": "Trenutno okno",
+        "new_window": "Novo okno",
+        "insert_edit_image": "Vstavi/uredi sliko",
+        "image_source": "Vir",
+        "image_alt": "Nadomestni opis",
+        "width": "Širina",
+        "height": "Višina",
+        "lock_aspect_ratio": "Zakleni razmerje stranic",
+        "unlock_aspect_ratio": "Odkleni razmerje stranic",
+        "insert_table": "Vstavi tabelo",
+        "table_add_row": "Dodaj vrstico",
+        "table_add_column": "Dodaj stolpec",
+        "table_insert_row_above": "Vstavi vrstico nad",
+        "table_insert_row_below": "Vstavi vrstico pod",
+        "table_insert_column_left": "Vstavi stolpec levo",
+        "table_insert_column_right": "Vstavi stolpec desno",
+        "table_delete_row": "Izbriši vrstico",
+        "table_delete_column": "Izbriši stolpec",
+        "table_delete": "Izbriši tabelo",
+        "table_toggle_row_header": "Preklopi vrstico glave",
+        "table_toggle_column_header": "Preklopi stolpec glave",
+        "table_cell_background": "Ozadje celice",
+        "table_cell_background_clear": "Odstrani ozadje",
+        "table_merge_cells": "Združi celice",
+        "text_color": "Barva teksta",
+        "background_color": "Barva ozadja",
+        "rtl": "Od desne proti levi",
+        "ltr": "Od leve proti desni",
+        "table_unmerge_cells": "Razdruži celice",
+        "table_resize_row": "Spremeni višino vrstice",
+        "table_resize_column": "Spremeni širino stolpca",
+        "remove_link": "Odstrani povezavo",
+        "edit_link": "Uredi povezavo",
+        "image_align": "Poravnaj sliko",
+        "image_resize": "Spremeni velikost slike",
+        "insert_image_url": "Slika z naslova URL",
+        "table_size": "{{rows}} x {{columns}}"
+    },
+    "lexical-messages": {
+        "write_your_message": "Napišite svoje sporočilo"
     }
 }
