@@ -859,7 +859,9 @@
             "mark_manually": "Oznaczaj manualnie",
             "filter_name_required": "Nazwa filtra jest wymagana",
             "default": "Domyślne",
-            "recover_messages_infotext": "Odzyskaj e-maile usunięte z kosza wpisując słowo kluczowe uwzględnione w pierwszych 100 znakach wiadomości lub wybierając datę.\nWybrana data będzie uwzględniać e-maile usunięte do 3 dni przed nią i do 3 dni po niej.\nPo ukończeniu wyszukiwania zostaniesz przekierowany na stronę z wynikami, gdzie będziesz mógł wybrać, które elementy przywrócić."
+            "recover_messages_infotext": "Odzyskaj e-maile usunięte z kosza wpisując słowo kluczowe uwzględnione w pierwszych 100 znakach wiadomości lub wybierając datę.\nWybrana data będzie uwzględniać e-maile usunięte do 3 dni przed nią i do 3 dni po niej.\nPo ukończeniu wyszukiwania zostaniesz przekierowany na stronę z wynikami, gdzie będziesz mógł wybrać, które elementy przywrócić.",
+            "header_name": "Nazwa nagłówka",
+            "value": "Wartość"
         },
         "actions": "Czynności",
         "active_filter": "Filtr aktywny",
@@ -911,7 +913,7 @@
         "filter_name": "Nazwa filtra",
         "from_distribution_list": "z listy dystrybucyjnej",
         "gb": "GB",
-        "header_name": "Nagłowek nazwany",
+        "header_name": "Nagłówek nazwany",
         "if": "Jeśli",
         "in": "w",
         "invite_not_replied": "nie uzyskano odpowiedzi na zaproszenie ",
@@ -1064,7 +1066,8 @@
         "filtersConditions": {
             "attachment": "Załącznik"
         },
-        "tb": "TB"
+        "tb": "TB",
+        "required_fields_to_fill_in": "Uzupełnij wymagane pola, aby stworzyć filtr"
     },
     "signatures": {
         "signature_heading": "Podpisy",
