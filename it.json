@@ -751,7 +751,9 @@
             "filter_name_required": "Il nome del filtro è obbligatorio",
             "mark_manually": "Contrassegna manualmente",
             "default": "Predefinito",
-            "recover_messages_infotext": "Ripristina dal cestino le email eliminate digitando una parola che è inclusa nei primi 100 caratteri del messaggio oppure seleziona una data di riferimento.\nSelezionando una data, verranno incluse tutte le email che sono state eliminate sia tre giorni prima sia 3 giorni dopo rispetto alla stessa.\nUna volta che la ricerca sarà completata, verrai reindirizzato alla pagina dei risultati dove potrai scegliere quali elementi ripristinare."
+            "recover_messages_infotext": "Ripristina dal cestino le email eliminate digitando una parola che è inclusa nei primi 100 caratteri del messaggio oppure seleziona una data di riferimento.\nSelezionando una data, verranno incluse tutte le email che sono state eliminate sia tre giorni prima sia 3 giorni dopo rispetto alla stessa.\nUna volta che la ricerca sarà completata, verrai reindirizzato alla pagina dei risultati dove potrai scegliere quali elementi ripristinare.",
+            "header_name": "Nome intestazione",
+            "value": "Valore"
         },
         "new_mail_optn": {
             "manually": "Manualmente",
@@ -957,7 +959,8 @@
         "filtersConditions": {
             "attachment": "Allegato"
         },
-        "tb": "TB"
+        "tb": "TB",
+        "required_fields_to_fill_in": "Compila i campi obbligatori per creare il filtro"
     },
     "search": {
         "attachment_note": "Cerca tutte le e-mail che hanno un allegato.",
